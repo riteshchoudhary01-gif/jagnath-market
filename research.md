@@ -1,24 +1,21 @@
-# Research: Milk ordering at a kirana shop
-
-## Problem
-A kirana shop in Ghatkopar sometimes orders more milk than it sells.
+ProblemA kirana shop in Ghatkopar sometimes orders more milk than it sells.
 The extra milk spoils.
 The order is currently decided from experience.
 Daily milk entries are recorded on printed muster cards.
 A simple tool could use those entries to suggest how much to order next.
 
-## Person
-Name: Khetaram
+PersonName: Khetaram
+
 Role: owner
 
-
 Existing solutions:
-Muster card par haath se likhna - Isse purana hisaab mil jata hai, lekin kal kitna milk mangana hai ye andaze se decide hota hai. Isi andaze se kabhi milk kam pad jata hai, kabhi zyada aakar kharab ho jata hai.
 
+Writing by hand on a muster card - This gives the old records, but how much milk to order tomorrow is decided by guesswork. Because of this guesswork, sometimes milk falls short, and sometimes extra milk comes and spoils.
 
-Bada billing aur inventory software - Ye badi dukaan ke liye hai, mehenga hai aur chalana mushkil hai. Khetaram ki chhoti kirana shop ke liye ye fit nahi hai, unko simple cheez chahiye.
+Big billing and inventory software - This is for big shops, it is expensive and difficult to use. It is not fit for Khetaram's small kirana shop, he needs something simple.
 
 Sources:
-Milk kharab kyun hota hai ispar padha - Milk zyada der garam me rakha rahe to kharab ho jata hai. Ek baar packet khul jaye ya date nikal jaye to bech nahi sakte. Isliye zyada order karna seedha nuksan hai.
 
-Chhoti dukaan me stock ka hisaab kaise rakhein ispar padha - Roz kitna bika ye likhne se agle din ka andaza sahi lagta hai. Jo saaman jaldi khatm hota hai wo zyada mangana chahiye, jo dheere bikta hai wo kam. Sirf andaze se order karne se paisa phansta hai.
+I read about why milk spoils - If milk is kept in heat for a long time, it spoils. Once a packet is opened or the date passes, it cannot be sold. So ordering extra is a direct loss.
+
+I read about how to keep stock accounts in a small shop - Writing how much was sold every day helps in guessing correctly for the next day. Items that finish quickly should be ordered more, and items that sell slowly should be ordered less. Ordering only by guesswork traps money.
