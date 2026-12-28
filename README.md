@@ -31,5 +31,4 @@ For example, only 3 litres of milk were left, so the tool suggested ordering 107
 The tool uses only one day of sales. If tomorrow is a Sunday, a festival day, or a rainy day, sales can be very different. It also cannot know if the supplier will give less stock or if prices change. So the order quantity is only a suggestion, not a final decision.
 
 ## Screen recording
-
-Recording link will be added here
+https://drive.google.com/file/d/1_dbm4MTxp4MVN3gcITT5ZglkcLwt8ZtX/view?usp=sharing
