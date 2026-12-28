@@ -1,9 +1,9 @@
 # Fieldwork
 
-Place: Jagnath Kirana, Ghatkopar
-Date and time: 28 December 2026, 12:43 pm
-Time spent: 20 minutes
-Photos: shop1.jpg and shop2.jpg
+- Place: Jagnath Kirana, Ghatkopar
+- Date and time: 28 December 2026, 12:43 pm
+- Time spent: 20 minutes
+- Photos: shop1.jpg and shop2.jpg
 
 Person: Khetaram, owner
 
