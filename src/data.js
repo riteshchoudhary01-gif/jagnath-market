@@ -1,0 +1,22 @@
+﻿export const initialProducts = [
+  {id:'p1',name:'Rice',opening:'90',openingUnit:'kg',sold:'30',soldUnit:'kg',closing:'60',closingUnit:'kg',price:'120',priceUnit:'₹/kg'},
+  {id:'p2',name:'Sugar',opening:'100',openingUnit:'kg',sold:'50',soldUnit:'kg',closing:'50',closingUnit:'kg',price:'64',priceUnit:'₹/kg'},
+  {id:'p3',name:'Wheat',opening:'90',openingUnit:'kg',sold:'60',soldUnit:'kg',closing:'30',closingUnit:'kg',price:'44',priceUnit:'₹/kg'},
+  {id:'p4',name:'Milk',opening:'50',openingUnit:'L',sold:'',soldUnit:'L',closing:'3',closingUnit:'L',price:'64',priceUnit:'₹/L'},
+  {id:'p5',name:'Oil',opening:'60',openingUnit:'L',sold:'30',soldUnit:'L',closing:'30',closingUnit:'L',price:'200',priceUnit:'₹/L'},
+  {id:'p6',name:'Tea Powder',opening:'7',openingUnit:'kg',sold:'3',soldUnit:'kg',closing:'4',closingUnit:'kg',price:'160',priceUnit:'₹/kg'},
+  {id:'p7',name:'Salt',opening:'30',openingUnit:'kg',sold:'20',soldUnit:'kg',closing:'10',closingUnit:'kg',price:'34',priceUnit:'₹/kg'},
+  {id:'p8',name:'Maggi',opening:'3',openingUnit:'box',sold:'1',soldUnit:'box',closing:'2',closingUnit:'box',price:'1320',priceUnit:'₹/box'},
+  {id:'p9',name:'Bread',opening:'10',openingUnit:'pcs',sold:'8',soldUnit:'pcs',closing:'2',closingUnit:'pcs',price:'60',priceUnit:'packet'},
+  {id:'p10',name:'Poha',opening:'25',openingUnit:'kg',sold:'13',soldUnit:'kg',closing:'12',closingUnit:'kg',price:'60',priceUnit:'₹/kg'},
+  {id:'p11',name:'Chana Dal',opening:'30',openingUnit:'kg',sold:'20',soldUnit:'kg',closing:'10',closingUnit:'kg',price:'160',priceUnit:'₹/kg'},
+  {id:'p12',name:'Moong Dal',opening:'30',openingUnit:'kg',sold:'10',soldUnit:'kg',closing:'20',closingUnit:'kg',price:'150',priceUnit:'₹/kg'},
+  {id:'p13',name:'Toor Dal',opening:'30',openingUnit:'kg',sold:'10',soldUnit:'kg',closing:'20',closingUnit:'kg',price:'180',priceUnit:'₹/kg'},
+  {id:'p14',name:'Jeera',opening:'5',openingUnit:'kg',sold:'3',soldUnit:'kg',closing:'2',closingUnit:'kg',price:'800',priceUnit:'₹/kg'},
+  {id:'p15',name:'Honey',opening:'1',openingUnit:'kg',sold:'0.25',soldUnit:'kg',closing:'0.75',closingUnit:'kg',price:'1100',priceUnit:'₹/kg'},
+  {id:'p16',name:'Coriander Powder',opening:'2',openingUnit:'kg',sold:'',soldUnit:'kg',closing:'',closingUnit:'kg',price:'700',priceUnit:'₹/kg'},
+  {id:'p17',name:'Biscuit',opening:'3',openingUnit:'box',sold:'2',soldUnit:'box',closing:'1',closingUnit:'box',price:'125',priceUnit:'₹/box'},
+  {id:'p18',name:'Noodles',opening:'24',openingUnit:'pcs',sold:'15',soldUnit:'pcs',closing:'9',closingUnit:'pcs',price:'12',priceUnit:'packet'},
+  {id:'p19',name:'Potato',opening:'30',openingUnit:'kg',sold:'20',soldUnit:'kg',closing:'10',closingUnit:'kg',price:'60',priceUnit:'₹/kg'},
+  {id:'p20',name:'Onion',opening:'30',openingUnit:'kg',sold:'25',soldUnit:'kg',closing:'5',closingUnit:'kg',price:'80',priceUnit:'₹/kg'}
+];
