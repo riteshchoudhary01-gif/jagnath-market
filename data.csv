@@ -2,7 +2,7 @@ product,opening,unit,sold,closing,price,price_unit
 Rice,90,kg,30,60,120,₹/kg
 Sugar,100,kg,50,50,64,₹/kg
 Wheat,90,kg,60,30,44,₹/kg
-Milk,50,L,,3,64,₹/L
+Milk,50,L,55,3,64,₹/L
 Oil,60,L,30,30,200,₹/L
 Tea Powder,7,kg,3,4,160,₹/kg
 Salt,30,kg,20,10,34,₹/kg
@@ -14,7 +14,7 @@ Moong Dal,30,kg,10,20,150,₹/kg
 Toor Dal,30,kg,10,20,180,₹/kg
 Jeera,5,kg,3,2,800,₹/kg
 Honey,1,kg,0.25,0.75,1100,₹/kg
-Coriander Powder,2,kg,,,700,₹/kg
+Coriander Powder,2,kg, 1500,500,700,₹/kg
 Biscuit,3,box,2,1,125,₹/box
 Noodles,24,pcs,15,9,12,packet
 Potato,30,kg,20,10,60,₹/kg
